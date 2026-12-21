@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#1f4e4a">
+<title>Visualizing Property Offer Types: The Hyde Park New Cairo Dataset</title>
+<meta name="description" content="What can actually be counted in the Hyde Park New Cairo record: six phases, 201 dated listings, two starting prices, and eight columns that stay empty. With the charts, the method and the source lines.">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Visualizing Property Offer Types: The Hyde Park New Cairo Dataset">
+<meta property="og:description" content="What can actually be counted in the Hyde Park New Cairo record: six phases, 201 dated listings, two starting prices, and eight columns that stay empty. With the charts, the method and the source lines.">
+<style>
+:root{--ink:#16202a;--muted:#5c6b7a;--line:#e2e7ec;--accent:#0d6b58;--soft:#f6f8f9}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink)}
+a{color:var(--accent)}
+header.site{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header.site .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;padding:14px 20px}
+header.site .brand{font-weight:700;letter-spacing:-.01em;margin-right:auto;text-decoration:none;color:var(--ink)}
+header.site nav{display:flex;flex-wrap:wrap;gap:16px}
+header.site nav a{font-size:.92rem;color:var(--muted);text-decoration:none;padding:4px 0}
+header.site nav a:hover{color:var(--accent)}
+main{padding:34px 0 20px}
+h1{font-size:2.05rem;line-height:1.2;letter-spacing:-.02em;margin:.1em 0 .5em}
+h2{font-size:1.32rem;margin:2em 0 .5em;letter-spacing:-.01em}
+h3{font-size:1.08rem;margin:1.4em 0 .4em}
+p,li{margin:.62em 0}
+figure{margin:1.6em 0}
+figure img{width:100%;height:auto;border-radius:8px;display:block}
+figcaption{font-size:.87rem;color:var(--muted);margin-top:.5em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin:1.4em 0}
+.card{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.card img{width:100%;height:170px;object-fit:cover;display:block}
+.card .body{padding:12px 14px}
+.card h3{margin:.1em 0 .3em;font-size:1rem}
+.card p{margin:0;font-size:.9rem;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:.95rem;margin:1.2em 0}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--soft)}
+ul.chapters{list-style:none;padding:0}
+ul.chapters li{padding:13px 0;border-bottom:1px solid var(--line)}
+ul.chapters a{text-decoration:none;font-weight:600}
+.faq dt{font-weight:650;margin-top:1.1em}
+.faq dd{margin:.35em 0 0;color:#2a3743}
+footer.site{border-top:1px solid var(--line);background:var(--soft);padding:26px 0 40px;margin-top:40px}
+footer.site h2{font-size:1.05rem;margin-top:0}
+footer.site ol{font-size:.9rem;color:#33404d;padding-left:1.2em}
+footer.site li{margin:.4em 0}
+.disclosure{font-size:.85rem;color:var(--muted);margin-top:1.4em}
+</style>
+<style id="palette">:root{--accent:#2b2f6b;--acc:#2b2f6b;--soft:#f6f0f4;--bg:#fcfafb;--line:#e8dbe3;--muted:#574a52;--mut:#574a52;--ink:#221a1f}a{color:#2b2f6b}h1,h2,h3{color:#221a1f}header,footer{background:#f6f0f4}.v,.n,.kicker,.eyebrow{color:#2b2f6b}</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="/dataset/">The Hyde Park New Cairo Dataset</a>
+<nav><a href="/dataset/">Overview</a><a href="/dataset/phases">Phases</a><a href="/dataset/units">Units</a><a href="/dataset/gallery">Gallery</a><a href="/dataset/faq">FAQ</a></nav>
+</div></header>
+<main><div class="wrap">
+<article><h1>Visualizing Property Offer Types</h1>
+<p><em>Last verified: 20 December 2026.</em></p>
+<figure><img src="/img/garden-ville-masterplan.jpg" alt="Masterplan drawing of the Garden Ville phase showing villa rows and their plots" loading="lazy"><figcaption>The Garden Ville phase masterplan from the developer brochure: villa rows and plots.</figcaption></figure>
+<p>Eight property types are listed and four of them have an area behind the name. The chart is a table because a bar chart would imply a comparison the data cannot support.</p>
+<h2>Chart seven: what the eight property types are</h2>
+<p><strong>Title:</strong> Eight property types, four with a published area <strong>Subtitle:</strong> Product types listed on the project page, and the type of published evidence behind each</p>
+<table><tr><th>Product type</th><th>Published on the page</th><th>Published area evidence</th></tr><tr><td>Apartments</td><td>Yes</td><td>Yes: 115 and 170 m² in a brochure, 70 to 79 m² in listings</td></tr><tr><td>Townhouses</td><td>Yes</td><td>Yes: 261 m² in a brochure</td></tr><tr><td>Twin houses</td><td>Yes</td><td>Yes: 340 m² in a brochure</td></tr><tr><td>Villas</td><td>Yes</td><td>No area in the material checked</td></tr><tr><td>Offices</td><td>Yes</td><td>No</td></tr><tr><td>Clinics</td><td>Yes</td><td>No</td></tr><tr><td>Studios</td><td>Listed in listings</td><td>Yes: 70 m²</td></tr><tr><td>Commercial units</td><td>Yes</td><td>No</td></tr></table>
+<p><strong>Encoding:</strong> a two-column table chart with a tick or a dash in the evidence column, rather than a bar chart. <strong>Annotation:</strong> a footnote reading "a type can be listed and undocumented at the same time". <strong>Source line:</strong> Broker project page, observed 20 December 2026; brochure figures from Garden Ville, GP Residence and the type catalogues. <strong>ALT:</strong> A table of the eight property types, marking which four have a published area and which four do not.</p>
+<h2>Why a table rather than bars</h2>
+<p>Because the data is presence and absence, not magnitude. A bar chart of eight types would require a number for each, and the only number available is a count of evidence items, which would be a chart of the research rather than of the property.</p>
+<p>The table makes the honest statement: four types have published areas, four do not.</p>
+<h2>What the chart establishes</h2>
+<p>That the project page lists eight types, and that published area evidence exists for four of them. The four without evidence are not necessarily smaller or larger; they are undocumented in the material located.</p>
+<h2>The analytical note on the eight types</h2>
+<p>A product list and a product specification are different documents. The page provides the first and, for half the types, nothing of the second. A buyer interested in a villa or an office has less published material to work with than a buyer interested in an apartment or a townhouse, and that asymmetry is worth knowing before starting.</p>
+<p>A product list is not a product specification, and half of this one is a list.</p>
+<p>What is left open about the offer types in the data is not a gap in the file; it is a question for the seller. For the current position, <a href="https://broker.com.eg/en/project/hydepark/?utm_source=github_pages&utm_medium=referral&utm_campaign=hydepark&utm_content=v38_site">the Hyde Park New Cairo project page on Broker</a> is where the listings and their dates are kept current, and that is where the comparison starts. Use the sales team's WhatsApp line to request the offer type behind each listing.</p>
+<h2>Numbered source register</h2>
+<p>S1 Broker, Hyde Park New Cairo project page (English), observed 20 December 2026. Listings and prices dated 12 December 2026 on the page. S2 Hyde Park Developments brochure files, observed 20 December 2026, with page counts and file dates as recorded in V21/C02.</p>
+<p>---</p>
+</article>
+<p><a href="/dataset/">&larr; Back to the overview</a></p>
+</div></main>
+<footer class="site"><div class="wrap">
+<h2>Sources</h2><ol><li>Hyde Park Developments &mdash; the Hyde Park New Cairo project page on Broker, including its dated listing set. Read and verified 21 December 2026.</li><li>Hyde Park Developments &mdash; developer phase pages for the residential phases, page data last updated 3 January 2024. Read 20 December 2026.</li><li>Hyde Park Developments &mdash; Garden Residence, Grand Park Residence, Grand Park Villas, Garden Ville, Greens Signature and Peaksville brochures (official PDFs), file dates 10 June 2021 to 2 October 2023. Read 20 December 2026.</li><li>Hyde Park Developments &mdash; media centre, 29 press releases, newest dated 9 July 2026.</li><li>Wikipedia &mdash; New Cairo. <a href="https://en.wikipedia.org/wiki/New_Cairo">https://en.wikipedia.org/wiki/New_Cairo</a> &mdash; read 21 December 2026. Cited only for the city, its government and its founding; Wikipedia states no prices, areas or handover dates for this project.</li></ol>
+<p class="disclosure">This site is operated by a marketing partner working with Broker on Hyde Park New Cairo. The project page linked here is operated by Broker. Images and plans are reproduced from the developer's own brochures and project page.</p>
+</div></footer>
+</body>
+</html>

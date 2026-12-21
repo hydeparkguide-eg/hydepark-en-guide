@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hydeparkguide-eg.github.io/hydepark-en-guide/sitemap.xml
